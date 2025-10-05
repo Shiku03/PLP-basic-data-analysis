@@ -1,3 +1,4 @@
+#Part 1: Loading and Exploring data
 #import pandas library
 import pandas as pd
 
@@ -24,6 +25,23 @@ print(missing_percentage)
 #drop rows with any missing value
 dropped_rows=df.dropna()
 print(dropped_rows)
+
+#Basic Data Analysis
+#Basic statistics of the money column
+basic_statistics=df.describe()
+print(basic_statistics)
+
+#average price for the different coffee types sold
+avg_coffee_price_per_type=df.groupby('coffee_name')['money'].mean()
+print(avg_coffee_price_per_type)
+
+
+
+
+
+
+
+
 
 
 
