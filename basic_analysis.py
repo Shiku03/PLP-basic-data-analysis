@@ -35,7 +35,10 @@ print(basic_statistics)
 avg_coffee_price_per_type=df.groupby('coffee_name')['money'].mean()
 print(avg_coffee_price_per_type)
 
-
+#Findings so far
+#1. The cheapest item is Espresso and the most expensive is Hot Chocolate
+#2.The lowest sale is 18.12 and the highest is 40.00
+#The average price of coffee sold is 31.75
 
 
 
