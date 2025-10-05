@@ -2,6 +2,10 @@
 #import pandas library
 import pandas as pd
 
+#import matplotlib
+import matplotlib.pyplot as plt
+
+
 #load the coffee sales data
 df= pd.read_csv('coffee_sales.csv')
 
@@ -39,6 +43,19 @@ print(avg_coffee_price_per_type)
 #1. The cheapest item is Espresso and the most expensive is Hot Chocolate
 #2.The lowest sale is 18.12 and the highest is 40.00
 #The average price of coffee sold is 31.75
+
+#Task 3:Visualizing data
+#Line chart of coffee_name vs price
+
+#group sales by the date and get the average price for each
+daily_avg=df.groupby('date')['money'].mean().reset_index()
+plt.plot(daily_avg['date'], daily_avg['money'],marker='o')
+plt.xlabel('Date')
+plt.ylabel('Sales')
+plt.title('Average Sales Over Time')
+#plt.show()-> plt.savefig() has been used since there's no GUI for the plot to be displayed
+plt.savefig('coffee_plot.png')
+
 
 
 
