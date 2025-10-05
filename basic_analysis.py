@@ -57,6 +57,18 @@ plt.title('Average Sales Over Time')
 plt.savefig('coffee_plot.png')
 
 
+#Bar chart showing average price per coffee type
+print(df.columns)
+avg_coffee_price_per_type=avg_coffee_price_per_type.reset_index().plot(kind='bar')
+plt.xlabel('Coffee Type')
+plt.xticks(rotation=45,ha='right')
+plt.ylabel('Average Price')
+plt.title('Average Coffee Prices')
+#plt.show()-> plt.savefig() has been used since there's no GUI for the plot to be displayed
+plt.savefig('coffee_price.png')
+
+
+
 
 
 
