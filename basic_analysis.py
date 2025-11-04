@@ -67,7 +67,23 @@ plt.title('Average Coffee Prices')
 #plt.show()-> plt.savefig() has been used since there's no GUI for the plot to be displayed
 plt.savefig('coffee_price.png')
 
+#A histogram showing the distribution of the average prices of coffee sold
+df['money'].plot(kind='hist',bins=10,edgecolor='black')
+plt.xlabel('Price')
+plt.ylabel('Coffee Prices')
+plt.ylim(0,45)
+plt.title('Coffee Price Distribution')
+#plt.show()-> plt.savefig() has been used since there's no GUI for the plot to be displayed
+plt.savefig('coffee_histogram.png')
 
+#Scatter plot
+df.plot(kind='scatter' , x='coffee_name',y='money',color='red')
+plt.xlabel('Coffee Type')
+plt.xticks(rotation=45,ha='right')
+plt.ylabel('Price')     
+plt.title('Coffee Price Scatter Plot')
+#plt.show()-> plt.savefig() has been used since there's no GUI for the plot to be displayed
+plt.savefig('coffee_scatter.png')
 
 
 
